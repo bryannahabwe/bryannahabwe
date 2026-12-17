@@ -8,6 +8,22 @@ Senior Backend Engineer specializing in Java, Spring Boot, Payments, and Financi
 
 ---
 
+## Featured project
+
+### [mobile-money-sandbox](https://github.com/bryannahabwe/mobile-money-sandbox)
+
+[![CI](https://github.com/bryannahabwe/mobile-money-sandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/bryannahabwe/mobile-money-sandbox/actions/workflows/ci.yml)
+
+You ask a provider to pay a customer and the request times out. Did the money move? This payments API treats "I don't know yet" as a normal state, so a lost answer never becomes a double payment.
+
+- Every payment is sent to the provider once, then confirmed by webhook, status check or reconciliation
+- Duplicate requests, repeated webhooks and simultaneous payouts are tested against a real PostgreSQL database
+- Double-entry ledger, and one command to run the whole demo
+
+Java · Spring Boot · PostgreSQL · Docker
+
+---
+
 ## What I build
 
 - **Payment systems** — integrating banks and MNOs (MTN, Airtel) for real-time transaction processing
@@ -56,7 +72,7 @@ Most of my production work lives in private repos — the [case studies on my po
 
 ## Currently
 
-- 🔨 &nbsp;Publishing a clean public version of the **Sacco Management System** — core banking for member savings and loans (Java, Spring Boot, Docker, MySQL)
+- 🔨 &nbsp;Built **[mobile-money-sandbox](https://github.com/bryannahabwe/mobile-money-sandbox)**: a payments API that stays correct when the mobile-money provider doesn't (Java, Spring Boot, PostgreSQL)
 - 📖 &nbsp;Deepening knowledge of Kubernetes and cloud-native deployment (AWS)
 - 🤝 &nbsp;Open to senior backend roles, especially in fintech or investment platforms
 
